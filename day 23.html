@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box{
+      height: 150px;
+      width: 150px;
+      background-color: aqua;
+    }
+    .event{
+      display: flex;
+      
+      gap: 2px;
+    }
+
+    #form{
+      border: 3px solid;
+      background-color: rgb(220, 226, 220);
+      width: 90px;
+      display: flex;
+      height: 150px;
+      flex-direction: column;
+      box-shadow: inset;
+
+
+    }
+  </style>
+</head>
+<body>
+  <h1>mouse event</h1>
+<div class="event">
+  <div class="box" onclick="alert('contactFormSubmit')">onclick</div>
+  <div class="box" oncontextmenu="alert('activated right')">onclicktextmenu</div>
+  <div class="box" ondblclick="alert('activated right')">onclicktextmenu</div>
+  <div class="box" onmousedown="alert('activated right')">onclicktextmenu</div>
+  <div class="box" onmouseup="alert('activated right')">onclicktextmenu</div>
+  <div class="box" onmouseover="alert('activated over')">onclicktextmenu</div>
+  <div class="box" onmouseout="alert('activated over')">onclicktextmenu</div>
+  <div class="box" onmouseleave="alert('activated over')">onclickleave</div>
+  <div class="box" onmousemove="alert('activated over')">onclickleave</div>
+  <div class="box" onmousewheel="alert('activated over')">onclickleave</div>
+  </div>
+
+
+  <h2>keyboard event</h2>
+
+
+
+  <form id="form" action="">
+    <label for="">onkeydown:</label>
+    <input type="text" onkeydown="alert(this.value)">
+    
+    <label for="">onkeyup:</label>
+    <input type="text" onkeyup="alert(this.value)">
+
+    <label for="">onkeypress:</label>
+    <input type="text" onkeypress="alert(this.value)">
+
+    <button>submit</button>
+
+  </form>
+  <script>
+    function contactFormSubmit(){
+      alert('contact form submitted succesfully')
+    }
+
+  </script>
+</body>
+</html>
